@@ -2,8 +2,8 @@
 
 Auto-published every 12h.
 
-Last updated: 2026-12-06 05:16 UTC
-Total configs: 1230  |  Clash-compatible: 1152
+Last updated: 2026-12-06 19:45 UTC
+Total configs: 1284  |  Clash-compatible: 1208
 
 ## Use in V2rayNG 
 Add as a subscription URL base64
